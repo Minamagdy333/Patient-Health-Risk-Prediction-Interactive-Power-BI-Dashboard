@@ -56,10 +56,10 @@ The dashboard contains four main sections:
 ![Patient Overview](C:\Users\Static\Desktop\Data Analysis Youtube\Patient-Health-Risk-Analytics\Screen Shots)
 
 ### Disease Analysis
-![Disease Analysis](screenshots/disease-analysis.png)
+![Disease Analysis]()
 
 ### Risk Factors
-![Risk Factors](screenshots/risk-factors.png)
+![Risk Factors](C:\Users\Static\Desktop\Data Analysis Youtube\Patient-Health-Risk-Analytics\Screen Shots screenshots/risk-factors.png)
 
 ### Clinical Analysis
 ![Clinical Analysis](screenshots/clinical-analysis.png)
