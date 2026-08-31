@@ -53,7 +53,7 @@ The dashboard contains four main sections:
 ## 📊 Dashboard Preview
 
 ### Patient Overview
-![Patient Overview](screenshots/overview.png)
+![Patient Overview](C:\Users\Static\Desktop\Data Analysis Youtube\Patient-Health-Risk-Analytics\Screen Shots)
 
 ### Disease Analysis
 ![Disease Analysis](screenshots/disease-analysis.png)
