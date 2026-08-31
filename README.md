@@ -56,7 +56,7 @@ The dashboard contains four main sections:
 ![Patient Overview](overview.png)
 
 ### Disease Analysis
-![Disease Analysis]()
+![Disease Analysis](disease-analysis.png)
 
 ### Risk Factors
 ![Risk Factors](risk-factors.png)
@@ -64,6 +64,3 @@ The dashboard contains four main sections:
 ### Clinical Analysis
 ![Clinical Analysis](clinical-analysis.png)
 
-## ⚠️ Disclaimer
-
-This project is for educational and portfolio purposes only and is not intended for medical diagnosis.
